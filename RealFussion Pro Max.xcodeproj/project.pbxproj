@@ -1,0 +1,602 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		33A2DEC52FE36CEE00D8AE6E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 33A2DEAC2FE36CED00D8AE6E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 33A2DEB32FE36CED00D8AE6E;
+			remoteInfo = "RealFussion Pro Max";
+		};
+		33A2DECF2FE36CEE00D8AE6E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 33A2DEAC2FE36CED00D8AE6E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 33A2DEB32FE36CED00D8AE6E;
+			remoteInfo = "RealFussion Pro Max";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		33A2DEB42FE36CED00D8AE6E /* RealFussion Pro Max.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "RealFussion Pro Max.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		33A2DEC42FE36CEE00D8AE6E /* RealFussion Pro MaxTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "RealFussion Pro MaxTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		33A2DECE2FE36CEE00D8AE6E /* RealFussion Pro MaxUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "RealFussion Pro MaxUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		33A2DED62FE36CEE00D8AE6E /* Exceptions for "RealFussion Pro Max" folder in "RealFussion Pro Max" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 33A2DEB32FE36CED00D8AE6E /* RealFussion Pro Max */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		33A2DEB62FE36CED00D8AE6E /* RealFussion Pro Max */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				33A2DED62FE36CEE00D8AE6E /* Exceptions for "RealFussion Pro Max" folder in "RealFussion Pro Max" target */,
+			);
+			path = "RealFussion Pro Max";
+			sourceTree = "<group>";
+		};
+		33A2DEC72FE36CEE00D8AE6E /* RealFussion Pro MaxTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "RealFussion Pro MaxTests";
+			sourceTree = "<group>";
+		};
+		33A2DED12FE36CEE00D8AE6E /* RealFussion Pro MaxUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "RealFussion Pro MaxUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		33A2DEB12FE36CED00D8AE6E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33A2DEC12FE36CEE00D8AE6E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33A2DECB2FE36CEE00D8AE6E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		33A2DEAB2FE36CED00D8AE6E = {
+			isa = PBXGroup;
+			children = (
+				33A2DEB62FE36CED00D8AE6E /* RealFussion Pro Max */,
+				33A2DEC72FE36CEE00D8AE6E /* RealFussion Pro MaxTests */,
+				33A2DED12FE36CEE00D8AE6E /* RealFussion Pro MaxUITests */,
+				33A2DEB52FE36CED00D8AE6E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		33A2DEB52FE36CED00D8AE6E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33A2DEB42FE36CED00D8AE6E /* RealFussion Pro Max.app */,
+				33A2DEC42FE36CEE00D8AE6E /* RealFussion Pro MaxTests.xctest */,
+				33A2DECE2FE36CEE00D8AE6E /* RealFussion Pro MaxUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		33A2DEB32FE36CED00D8AE6E /* RealFussion Pro Max */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33A2DED72FE36CEE00D8AE6E /* Build configuration list for PBXNativeTarget "RealFussion Pro Max" */;
+			buildPhases = (
+				33A2DEB02FE36CED00D8AE6E /* Sources */,
+				33A2DEB12FE36CED00D8AE6E /* Frameworks */,
+				33A2DEB22FE36CED00D8AE6E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				33A2DEB62FE36CED00D8AE6E /* RealFussion Pro Max */,
+			);
+			name = "RealFussion Pro Max";
+			packageProductDependencies = (
+			);
+			productName = "RealFussion Pro Max";
+			productReference = 33A2DEB42FE36CED00D8AE6E /* RealFussion Pro Max.app */;
+			productType = "com.apple.product-type.application";
+		};
+		33A2DEC32FE36CEE00D8AE6E /* RealFussion Pro MaxTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33A2DEDC2FE36CEE00D8AE6E /* Build configuration list for PBXNativeTarget "RealFussion Pro MaxTests" */;
+			buildPhases = (
+				33A2DEC02FE36CEE00D8AE6E /* Sources */,
+				33A2DEC12FE36CEE00D8AE6E /* Frameworks */,
+				33A2DEC22FE36CEE00D8AE6E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				33A2DEC62FE36CEE00D8AE6E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				33A2DEC72FE36CEE00D8AE6E /* RealFussion Pro MaxTests */,
+			);
+			name = "RealFussion Pro MaxTests";
+			packageProductDependencies = (
+			);
+			productName = "RealFussion Pro MaxTests";
+			productReference = 33A2DEC42FE36CEE00D8AE6E /* RealFussion Pro MaxTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		33A2DECD2FE36CEE00D8AE6E /* RealFussion Pro MaxUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33A2DEDF2FE36CEE00D8AE6E /* Build configuration list for PBXNativeTarget "RealFussion Pro MaxUITests" */;
+			buildPhases = (
+				33A2DECA2FE36CEE00D8AE6E /* Sources */,
+				33A2DECB2FE36CEE00D8AE6E /* Frameworks */,
+				33A2DECC2FE36CEE00D8AE6E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				33A2DED02FE36CEE00D8AE6E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				33A2DED12FE36CEE00D8AE6E /* RealFussion Pro MaxUITests */,
+			);
+			name = "RealFussion Pro MaxUITests";
+			packageProductDependencies = (
+			);
+			productName = "RealFussion Pro MaxUITests";
+			productReference = 33A2DECE2FE36CEE00D8AE6E /* RealFussion Pro MaxUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		33A2DEAC2FE36CED00D8AE6E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					33A2DEB32FE36CED00D8AE6E = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					33A2DEC32FE36CEE00D8AE6E = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 33A2DEB32FE36CED00D8AE6E;
+					};
+					33A2DECD2FE36CEE00D8AE6E = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 33A2DEB32FE36CED00D8AE6E;
+					};
+				};
+			};
+			buildConfigurationList = 33A2DEAF2FE36CED00D8AE6E /* Build configuration list for PBXProject "RealFussion Pro Max" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 33A2DEAB2FE36CED00D8AE6E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 33A2DEB52FE36CED00D8AE6E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				33A2DEB32FE36CED00D8AE6E /* RealFussion Pro Max */,
+				33A2DEC32FE36CEE00D8AE6E /* RealFussion Pro MaxTests */,
+				33A2DECD2FE36CEE00D8AE6E /* RealFussion Pro MaxUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		33A2DEB22FE36CED00D8AE6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33A2DEC22FE36CEE00D8AE6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33A2DECC2FE36CEE00D8AE6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		33A2DEB02FE36CED00D8AE6E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33A2DEC02FE36CEE00D8AE6E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33A2DECA2FE36CEE00D8AE6E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		33A2DEC62FE36CEE00D8AE6E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 33A2DEB32FE36CED00D8AE6E /* RealFussion Pro Max */;
+			targetProxy = 33A2DEC52FE36CEE00D8AE6E /* PBXContainerItemProxy */;
+		};
+		33A2DED02FE36CEE00D8AE6E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 33A2DEB32FE36CED00D8AE6E /* RealFussion Pro Max */;
+			targetProxy = 33A2DECF2FE36CEE00D8AE6E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		33A2DED82FE36CEE00D8AE6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "RealFussion Pro Max/Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = CAMERA_USAGE_DESCRIPTION;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arkit;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cazaputas.RealFussion-Pro-Max";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		33A2DED92FE36CEE00D8AE6E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "RealFussion Pro Max/Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = CAMERA_USAGE_DESCRIPTION;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arkit;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cazaputas.RealFussion-Pro-Max";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		33A2DEDA2FE36CEE00D8AE6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		33A2DEDB2FE36CEE00D8AE6E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		33A2DEDD2FE36CEE00D8AE6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cazaputas.RealFussion-Pro-MaxTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealFussion Pro Max.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealFussion Pro Max";
+			};
+			name = Debug;
+		};
+		33A2DEDE2FE36CEE00D8AE6E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cazaputas.RealFussion-Pro-MaxTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealFussion Pro Max.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealFussion Pro Max";
+			};
+			name = Release;
+		};
+		33A2DEE02FE36CEE00D8AE6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cazaputas.RealFussion-Pro-MaxUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "RealFussion Pro Max";
+			};
+			name = Debug;
+		};
+		33A2DEE12FE36CEE00D8AE6E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6PK62QUA3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cazaputas.RealFussion-Pro-MaxUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "RealFussion Pro Max";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		33A2DEAF2FE36CED00D8AE6E /* Build configuration list for PBXProject "RealFussion Pro Max" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33A2DEDA2FE36CEE00D8AE6E /* Debug */,
+				33A2DEDB2FE36CEE00D8AE6E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		33A2DED72FE36CEE00D8AE6E /* Build configuration list for PBXNativeTarget "RealFussion Pro Max" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33A2DED82FE36CEE00D8AE6E /* Debug */,
+				33A2DED92FE36CEE00D8AE6E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		33A2DEDC2FE36CEE00D8AE6E /* Build configuration list for PBXNativeTarget "RealFussion Pro MaxTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33A2DEDD2FE36CEE00D8AE6E /* Debug */,
+				33A2DEDE2FE36CEE00D8AE6E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		33A2DEDF2FE36CEE00D8AE6E /* Build configuration list for PBXNativeTarget "RealFussion Pro MaxUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33A2DEE02FE36CEE00D8AE6E /* Debug */,
+				33A2DEE12FE36CEE00D8AE6E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 33A2DEAC2FE36CED00D8AE6E /* Project object */;
+}
